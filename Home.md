@@ -34,4 +34,4 @@ Githubissa normaalit Markdown-kielen ylä- ja alaindeksit eivät toimi, vaan ne 
 
 Huoneen pinta-alal on 25 m<sup>2</sup>
 
-H<sub)2</sup>O on veden kemiallinen kaava 
+H<sub>2</sup>O on veden kemiallinen kaava 

@@ -36,3 +36,4 @@ CREATE DATABASE testaus
 COMMENT ON DATABASE testaus
     IS 'Python-testauksen tietokanta';
 ```
+> :bulb: jos query editor painike ei aktivoidu, valitse tietokannaksi "postgres", jolloin painike aktivoituu ja kopioi edellinen skripti editorin ikkunaan ja painasuorita-painiketta (poista comment(ehkä))
